@@ -1,5 +1,9 @@
 # Note_Taker
 
+## Enhanced live demo
+
+The self-contained demo in [`docs/index.html`](docs/index.html) is an enhanced, mobile-first notes app: search, sorting, tags, pinning, color labels, autosave with saved indicator, markdown-lite preview with checklists, dark mode, archive/restore, duplicate, delete with undo, import/export (.md/.txt), copy, keyboard shortcuts, and tasteful WebAudio sound effects with an on/off toggle. It stores notes in the browser (`localStorage`, migrating notes from the earlier demo format) and can be added to a phone home screen. The original app below uses an Express backend with JSON-file storage.
+
 **Note Taker**
 
 Week 11 homework Full-Stack Web Development
